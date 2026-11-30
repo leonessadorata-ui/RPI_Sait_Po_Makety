@@ -1,0 +1,47 @@
+.navbar-container {
+  padding-top: 24px;
+  margin-bottom: 70px;
+}
+
+.navbar {
+  background: var(--bg-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  color: var(--text-black);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 36px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-black);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.btn-contact {
+  background: var(--text-black);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: var(--shadow-btn);
+}
